@@ -425,6 +425,19 @@ body {
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Google Ads Tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18622060898"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'AW-18622060898');
+</script>
 </head>
 
 <body>
@@ -480,7 +493,13 @@ body {
         href="https://wa.me/919939491941?text=I%20WANT%20ID%20HERE.."
         class="whatsapp-btn"
         target="_blank"
-        onclick="return gtag_report_conversion(this.href)"
+        onclick="if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18622060898/SHTyCL-_1McdEOKy2K9F',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    }"
         rel="noopener noreferrer">
 
             <svg viewBox="0 0 24 24">
